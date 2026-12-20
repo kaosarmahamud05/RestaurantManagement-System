@@ -1,6 +1,6 @@
 # Restaurant Management System
 
-[![Java CI](https://github.com/kaosarmahamud05/RestaurantManagement-System/actions/workflows/java-ci.yml/badge.svg?branch=main)](https://github.com/kaosarmahamud05/RestaurantManagement-System/actions/workflows/java-ci.yml)
+[![Java CI](https://github.com/kaosarx5/RestaurantManagement-System/actions/workflows/java-ci.yml/badge.svg?branch=main)](https://github.com/kaosarx5/RestaurantManagement-System/actions/workflows/java-ci.yml)
 
 A Java console application for managing a restaurant menu, recording customer orders, printing bills, and reviewing sales.
 
@@ -28,7 +28,7 @@ GitHub Actions compiles the project with JDK 8 and JDK 17 and smoke-tests both a
 Clone the repository and move into the project directory:
 
 ```bash
-git clone https://github.com/kaosarmahamud05/RestaurantManagement-System.git
+git clone https://github.com/kaosarx5/RestaurantManagement-System.git
 cd RestaurantManagement-System
 ```
 
