@@ -1,0 +1,38 @@
+name: Java CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: Java ${{ matrix.java-version }}
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        java-version: ["8", "17"]
+
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+
+      - name: Set up Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: ${{ matrix.java-version }}
+
+      - name: Compile
+        run: javac -d out *.java
+
+      - name: Smoke-test restaurant management menu
+        run: printf '8\n' | java -cp out Main
+
+      - name: Smoke-test customer menu
+        run: printf '3\n' | java -cp out CustomerMain

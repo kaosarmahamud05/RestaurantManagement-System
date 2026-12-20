@@ -1,5 +1,7 @@
 # Restaurant Management System
 
+[![Java CI](https://github.com/kaosarmahamud05/RestaurantManagement-System/actions/workflows/java-ci.yml/badge.svg?branch=main)](https://github.com/kaosarmahamud05/RestaurantManagement-System/actions/workflows/java-ci.yml)
+
 A Java console application for managing a restaurant menu, recording customer orders, printing bills, and reviewing sales.
 
 ## Features
@@ -18,6 +20,8 @@ A Java console application for managing a restaurant menu, recording customer or
 - A terminal or command prompt
 
 The project uses only the Java standard library; no external dependencies or build tools are required.
+
+GitHub Actions compiles the project with JDK 8 and JDK 17 and smoke-tests both application entry points on pushes and pull requests to `main`.
 
 ## Run the application
 
