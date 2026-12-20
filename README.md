@@ -32,10 +32,11 @@ git clone https://github.com/kaosarmahamud05/RestaurantManagement-System.git
 cd RestaurantManagement-System
 ```
 
-Compile the source files into an `out` directory:
+Create an output directory and compile the source files into it:
 
 ```bash
-javac -d out *.java
+mkdir out
+javac -d out Customer.java CustomerMain.java Food.java Main.java Order.java OrderItem.java Person.java Restaurant.java RestaurantManagement.java
 ```
 
 Start the restaurant management menu:
